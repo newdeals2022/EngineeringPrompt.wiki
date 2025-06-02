@@ -106,7 +106,7 @@ This repository welcomes contributions from engineering professionals across all
 
 For questions, suggestions, or collaboration opportunities:
 
-- **Email**: engineering.methodologies@example.com
+- **Email**: engineering.methodologies@engineerprompt.com
 - **Issues**: Use GitHub Issues for bug reports
 - **Discussions**: Join our community discussions
 
